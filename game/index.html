@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>CANDY SPOT — Spot the Difference</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <h1>CANDY SPOT</h1>
+  <div class="sub" id="levelName"></div>
+  <div class="dots" id="dots" aria-hidden="true"></div>
+</header>
+<div id="hud">
+  <div class="pill" id="found"></div>
+  <div class="pill remain" id="remain"></div>
+  <div class="pill" id="timer"></div>
+  <div class="pill" id="score"></div>
+  <div class="pill" id="hints"></div>
+</div>
+<div id="msg" role="status" aria-live="polite"></div>
+<div id="stage">
+  <div class="panel" id="panelA" aria-label="Original picture"></div>
+  <div class="panel" id="panelB" aria-label="Changed picture"></div>
+</div>
+<div id="controls">
+  <button class="alt" id="hintBtn" type="button">💡 Hint</button>
+  <button class="alt" id="restartBtn" type="button">↺ Restart level</button>
+  <button id="nextBtn" type="button" style="display:none">Next level ▶</button>
+</div>
+<div class="keys">Tap a difference in either picture · Keyboard: arrows move the target, Tab switches picture, Enter taps</div>
+<div id="overlay">
+  <div class="card">
+    <h2 id="ovTitle"></h2>
+    <p id="ovText"></p>
+    <button id="ovBtn" type="button">Play again</button>
+  </div>
+</div>
+<div id="selftest"></div>
+<script type="module" src="./src/boot.js"></script>
+</body>
+</html>
